@@ -1,0 +1,37 @@
+name: Dhanush Krishna
+
+github: dhanush-730
+
+linkedin: https://www.linkedin.com/in/dhanush-krishna-cheetirala-353a66258/
+
+leetcode: dhanush_730
+
+codechef: dhanush_730
+
+tagline: >
+  Software Engineer | AI | Backend | GraphRAG
+
+location: India
+
+education: SRM University AP
+
+projects:
+  - Knowledge Layer
+  - AI Chatbot
+  - Banking System
+
+skills:
+  - Python
+  - Java
+  - C++
+  - JavaScript
+  - React
+  - Node.js
+  - FastAPI
+  - Docker
+  - Git
+  - Linux
+
+theme:
+  primary: "#58A6FF"
+  background: "#0D1117"
