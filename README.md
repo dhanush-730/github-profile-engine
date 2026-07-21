@@ -20,4 +20,14 @@ config/profile.yaml
  ▼      ▼        ▼         ▼
 Banner ASCII Terminal Stats
 
+
+## Current Progress
+
+- ✅ Configuration Loader
+- ✅ SVG Rendering Engine
+- ✅ Dynamic Banner Generator
+- ⏳ Banner Animation
+- ⏳ ASCII Portrait
+- ⏳ Terminal Animation
+
 More features coming soon...

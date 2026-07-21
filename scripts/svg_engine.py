@@ -33,3 +33,33 @@ class SVGEngine:
     def save(self, filename):
         Path("generated").mkdir(exist_ok=True)
         self.dwg.saveas(f"generated/{filename}")
+
+    def add_line(self, start, end, color="white", width=2):
+        self.dwg.add(
+            self.dwg.line(
+                start=start,
+                end=end,
+                stroke=color,
+                stroke_width=width,
+            )
+        )
+
+
+    def add_circle(self, center, radius, color="white"):
+        self.dwg.add(
+            self.dwg.circle(
+                center=center,
+                r=radius,
+                fill=color,
+            )
+        )
+
+
+    def add_rectangle(self, insert, size, color="white"):
+        self.dwg.add(
+            self.dwg.rect(
+                insert=insert,
+                size=size,
+                fill=color,
+            )
+        )
