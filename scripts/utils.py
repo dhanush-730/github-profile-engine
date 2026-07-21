@@ -1,10 +1,11 @@
 from pathlib import Path
 
+ROOT = Path(__file__).resolve().parent.parent
 
-ROOT_DIR = Path(__file__).parent.parent
+CONFIG_DIR = ROOT / "config"
 
-ASSETS = ROOT_DIR / "assets"
+GENERATED_DIR = ROOT / "generated"
 
-GENERATED = ROOT_DIR / "generated"
+ASSETS_DIR = ROOT / "assets"
 
-TEMPLATES = ROOT_DIR / "templates"
+TEMPLATES_DIR = ROOT / "templates"

@@ -30,4 +30,22 @@ Banner ASCII Terminal Stats
 - ⏳ ASCII Portrait
 - ⏳ Terminal Animation
 
+# GitHub Profile Engine
+
+Generate beautiful animated GitHub profile assets using Python.
+
+## Current Features
+
+- YAML configuration
+- SVG rendering engine
+- Static banner generation
+
+## Upcoming
+
+- Animated banner
+- ASCII portrait
+- Animated terminal
+- GitHub contribution graph
+- GitHub Actions automation
+
 More features coming soon...
